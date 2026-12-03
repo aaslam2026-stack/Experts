@@ -3,7 +3,7 @@
 **Prepared by:** Abd, Junior Financial Business & Risk Analyst
 **For:** Abdur Rehman, Senior Financial Business & Risk Analyst
 **Date:** December 3, 2026
-**Context:** See `Docs/GES-Company-Research.md`. GES is a PE-backed (Truelink Capital) serial acquirer of small, founder-led agencies and event-services firms.
+**Context:** See `docs/GES-Company-Research.md`. GES is a PE-backed (Truelink Capital) serial acquirer of small, founder-led agencies and event-services firms.
 
 Legend: **Core** = involved from day one · **Advisory** = part-time, reviews, or called in when needed
 **Agent** = built as a Claude Code subagent in `.claude/agents/`
@@ -73,9 +73,9 @@ Others join as advisors. That covers the four questions executives ask about eve
 
 ---
 
-## The 15 Expert Agents
+## The Expert Agents (see expert-roster.md for the full, current list of 26)
 
-All agents live in `.claude/agents/` (Claude Code project subagents). Each one reads `Docs/GES-Company-Research.md` for context and answers in a standard format: **Bottom line → Analysis → Risks → Open questions → What the M&A app should capture**.
+All agents live in `.claude/agents/` (Claude Code project subagents). Each one reads `docs/GES-Company-Research.md` for context and answers in a standard format: **Bottom line → Analysis → Risks → Open questions → What the M&A app should capture**.
 
 | # | Agent | Focus | Extra tools |
 |---|---|---|---|
