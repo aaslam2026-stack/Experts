@@ -1,6 +1,6 @@
 ---
 name: deal-financing
-description: Checks for how an acquisition is funded by an LBO-owned company: cash, revolver, incremental debt, sponsor equity, covenants, leverage and liquidity. Use for funding, debt or covenant questions.
+description: "Checks for how an acquisition is funded by an LBO-owned company: cash, revolver, incremental debt, sponsor equity, covenants, leverage and liquidity. Use for funding, debt or covenant questions."
 ---
 
 # Deal financing checks

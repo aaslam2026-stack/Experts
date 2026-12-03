@@ -1,0 +1,25 @@
+# Netlify builds the expert-team web app in web/ with no extra settings needed.
+# The only thing you must add in Netlify is the ANTHROPIC_API_KEY environment variable.
+
+[build]
+  base = "web"
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Prompted for when someone deploys with the "Deploy to Netlify" button.
+[template.environment]
+  ANTHROPIC_API_KEY = "Your Anthropic API key (from platform.claude.com). Stored as a secret in Netlify, never sent to the browser."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

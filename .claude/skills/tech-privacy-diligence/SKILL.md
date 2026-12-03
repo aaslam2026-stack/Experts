@@ -1,6 +1,6 @@
 ---
 name: tech-privacy-diligence
-description: Technology, cybersecurity and data privacy diligence checklist (GDPR/UK GDPR, CCPA) for event-tech and agency targets, plus security requirements for the M&A app itself. Use for tech, cyber, data or app-security questions.
+description: "Technology, cybersecurity and data privacy diligence checklist (GDPR/UK GDPR, CCPA) for event-tech and agency targets, plus security requirements for the M&A app itself. Use for tech, cyber, data or app-security questions."
 ---
 
 # Tech, cyber and privacy diligence

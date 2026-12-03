@@ -1,6 +1,6 @@
 ---
 name: sponsor-returns
-description: Private equity sponsor lens for add-on deals: value creation plan, multiple arbitrage, IRR and MOIC impact, hold period and exit story, and board reporting. Use for questions about Truelink's view or returns.
+description: "Private equity sponsor lens for add-on deals: value creation plan, multiple arbitrage, IRR and MOIC impact, hold period and exit story, and board reporting. Use for questions about Truelink's view or returns."
 ---
 
 # Sponsor returns lens

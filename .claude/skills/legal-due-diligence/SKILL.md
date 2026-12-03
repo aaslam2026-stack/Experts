@@ -1,6 +1,6 @@
 ---
 name: legal-due-diligence
-description: Legal due diligence checklist and key LOI/purchase agreement terms for tuck-in acquisitions: reps and warranties, indemnities, escrow, R&W insurance, earn-outs, non-competes, change-of-control and antitrust flags. Use for any legal or deal-terms question.
+description: "Legal due diligence checklist and key LOI/purchase agreement terms for tuck-in acquisitions: reps and warranties, indemnities, escrow, R&W insurance, earn-outs, non-competes, change-of-control and antitrust flags. Use for any legal or deal-terms question."
 ---
 
 # Legal due diligence and key terms

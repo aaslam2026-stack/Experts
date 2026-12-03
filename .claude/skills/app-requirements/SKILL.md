@@ -1,6 +1,6 @@
 ---
 name: app-requirements
-description: Product context and requirements templates for the GES M&A application: users, MVP scope, screens, data model, user stories and acceptance criteria. Use when designing, building or testing the app.
+description: "Product context and requirements templates for the GES M&A application: users, MVP scope, screens, data model, user stories and acceptance criteria. Use when designing, building or testing the app."
 ---
 
 # GES M&A app requirements

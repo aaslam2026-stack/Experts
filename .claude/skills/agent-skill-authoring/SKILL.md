@@ -1,6 +1,6 @@
 ---
 name: agent-skill-authoring
-description: Conventions for creating and improving the GES expert team's Claude Code subagents (.claude/agents) and skills (.claude/skills). Use when adding, changing or reviewing an agent or a skill.
+description: "Conventions for creating and improving the GES expert team's Claude Code subagents (.claude/agents) and skills (.claude/skills). Use when adding, changing or reviewing an agent or a skill."
 ---
 
 # Authoring agents and skills for this project

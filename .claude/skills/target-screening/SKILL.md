@@ -1,6 +1,6 @@
 ---
 name: target-screening
-description: Weighted scoring model and exclusion rules for screening GES acquisition targets, plus the current top-10 long-list. Use when finding, ranking or comparing acquisition targets.
+description: "Weighted scoring model and exclusion rules for screening GES acquisition targets, plus the current top-10 long-list. Use when finding, ranking or comparing acquisition targets."
 ---
 
 # Target screening model

@@ -1,6 +1,6 @@
 ---
 name: integration-playbook
-description: Post-merger integration playbook: Day 1 checklist, 100-day plan, operating model choice, synergy tracking and post-close KPIs for GES tuck-ins. Use for integration, synergy or post-close questions.
+description: "Post-merger integration playbook: Day 1 checklist, 100-day plan, operating model choice, synergy tracking and post-close KPIs for GES tuck-ins. Use for integration, synergy or post-close questions."
 ---
 
 # Integration playbook

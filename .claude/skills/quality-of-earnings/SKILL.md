@@ -1,6 +1,6 @@
 ---
 name: quality-of-earnings
-description: Financial due diligence checklist for quality of earnings: EBITDA adjustments, revenue quality, working capital peg, net debt items and red flags for event and agency businesses. Use when reviewing a target's financials.
+description: "Financial due diligence checklist for quality of earnings: EBITDA adjustments, revenue quality, working capital peg, net debt items and red flags for event and agency businesses. Use when reviewing a target's financials."
 ---
 
 # Quality of earnings checklist

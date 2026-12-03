@@ -1,6 +1,6 @@
 ---
 name: expert-panel-orchestration
-description: How to route a question to the right GES M&A experts, run them in parallel, resolve disagreements and merge their work into one answer. Use when a question needs more than one expert or the whole team.
+description: "How to route a question to the right GES M&A experts, run them in parallel, resolve disagreements and merge their work into one answer. Use when a question needs more than one expert or the whole team."
 ---
 
 # Expert panel orchestration

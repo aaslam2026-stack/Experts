@@ -1,6 +1,6 @@
 ---
 name: ask-the-team
-description: Ask the whole GES M&A expert team a question. Routes it through the expert-orchestrator, which picks the right experts, runs them together and returns one combined answer.
+description: "Ask the whole GES M&A expert team a question. Routes it through the expert-orchestrator, which picks the right experts, runs them together and returns one combined answer."
 argument-hint: "[your question]"
 disable-model-invocation: true
 context: fork

@@ -1,6 +1,6 @@
 ---
 name: events-industry-landscape
-description: Map of the events and exhibitions industry: competitors (Freeman, Encore, Nth Degree, Shepard, agencies), recent M&A, market growth and customer dynamics. Use for competitive, market or strategic-fit questions.
+description: "Map of the events and exhibitions industry: competitors (Freeman, Encore, Nth Degree, Shepard, agencies), recent M&A, market growth and customer dynamics. Use for competitive, market or strategic-fit questions."
 ---
 
 # Events industry landscape (as of Dec 2026)

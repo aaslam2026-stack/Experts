@@ -1,6 +1,6 @@
 ---
 name: deal-risk-register
-description: Risk register template, scoring model (likelihood x impact), standard M&A risk categories and downside scenarios for GES deals. Use whenever a deal, target or decision needs a risk view.
+description: "Risk register template, scoring model (likelihood x impact), standard M&A risk categories and downside scenarios for GES deals. Use whenever a deal, target or decision needs a risk view."
 ---
 
 # Deal risk register

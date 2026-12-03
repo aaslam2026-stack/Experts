@@ -1,6 +1,6 @@
 ---
 name: tax-structuring
-description: Tax structuring and tax diligence checklist for US, UK, Canada and Middle East acquisitions: asset vs. stock, step-ups, earn-out and rollover treatment. Use for deal structure or tax risk questions.
+description: "Tax structuring and tax diligence checklist for US, UK, Canada and Middle East acquisitions: asset vs. stock, step-ups, earn-out and rollover treatment. Use for deal structure or tax risk questions."
 ---
 
 # Tax structuring checklist

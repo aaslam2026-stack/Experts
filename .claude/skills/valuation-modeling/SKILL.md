@@ -1,6 +1,6 @@
 ---
 name: valuation-modeling
-description: Method and templates for valuing acquisition targets: EBITDA multiples, DCF, earn-outs, rollover equity, accretion to GES and sensitivity tables. Use for any valuation, pricing or deal-structure math.
+description: "Method and templates for valuing acquisition targets: EBITDA multiples, DCF, earn-outs, rollover equity, accretion to GES and sensitivity tables. Use for any valuation, pricing or deal-structure math."
 ---
 
 # Valuation modeling method

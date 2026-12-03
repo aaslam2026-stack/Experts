@@ -1,6 +1,6 @@
 ---
 name: comps-and-precedents
-description: Precedent transactions and market reference points for events, exhibitions, AV and experiential agency deals. Use when pricing a deal, benchmarking multiples, or arguing about what sellers expect.
+description: "Precedent transactions and market reference points for events, exhibitions, AV and experiential agency deals. Use when pricing a deal, benchmarking multiples, or arguing about what sellers expect."
 ---
 
 # Comps and precedents (public information only)

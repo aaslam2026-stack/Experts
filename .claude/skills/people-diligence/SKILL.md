@@ -1,6 +1,6 @@
 ---
 name: people-diligence
-description: Employment, union labor, key-person retention and culture diligence checklist for event-services and agency acquisitions. Use for HR, labor, founder retention or culture-fit questions.
+description: "Employment, union labor, key-person retention and culture diligence checklist for event-services and agency acquisitions. Use for HR, labor, founder retention or culture-fit questions."
 ---
 
 # People diligence checklist

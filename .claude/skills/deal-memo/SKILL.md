@@ -1,6 +1,6 @@
 ---
 name: deal-memo
-description: Investment committee deal memo format and go/no-go decision rules for GES executives. Use when writing a recommendation, a combined expert answer, or anything for executives to decide on.
+description: "Investment committee deal memo format and go/no-go decision rules for GES executives. Use when writing a recommendation, a combined expert answer, or anything for executives to decide on."
 ---
 
 # Deal memo format

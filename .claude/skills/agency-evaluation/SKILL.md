@@ -1,6 +1,6 @@
 ---
 name: agency-evaluation
-description: KPIs and evaluation method for experiential, creative and event marketing agency targets: client mix, utilization, margins, talent risk and pitch pipeline. Use when assessing an agency target like 2Heads, CSG Creative or TEMBO.
+description: "KPIs and evaluation method for experiential, creative and event marketing agency targets: client mix, utilization, margins, talent risk and pitch pipeline. Use when assessing an agency target like 2Heads, CSG Creative or TEMBO."
 ---
 
 # Agency evaluation

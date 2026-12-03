@@ -1,6 +1,6 @@
 ---
 name: ges-company-context
-description: Core facts about GES (Global Experience Specialists), its owner Truelink Capital, its brands, finances and acquisition history. Use whenever a question involves GES, its strategy, or whether a deal fits GES.
+description: "Core facts about GES (Global Experience Specialists), its owner Truelink Capital, its brands, finances and acquisition history. Use whenever a question involves GES, its strategy, or whether a deal fits GES."
 ---
 
 # GES company context
